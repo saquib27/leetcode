@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saquib27/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/saquib27/leetcode/tree/master/0011-container-with-most-water) |
 | [0079-word-search](https://github.com/saquib27/leetcode/tree/master/0079-word-search) |
 | [0198-house-robber](https://github.com/saquib27/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/saquib27/leetcode/tree/master/0200-number-of-islands) |
@@ -111,4 +112,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/saquib27/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/saquib27/leetcode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/saquib27/leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
