@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/saquib27/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/saquib27/leetcode/tree/master/0200-number-of-islands) |
 | [0735-asteroid-collision](https://github.com/saquib27/leetcode/tree/master/0735-asteroid-collision) |
+| [0983-minimum-cost-for-tickets](https://github.com/saquib27/leetcode/tree/master/0983-minimum-cost-for-tickets) |
 | [0994-rotting-oranges](https://github.com/saquib27/leetcode/tree/master/0994-rotting-oranges) |
 ## Depth-First Search
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0198-house-robber](https://github.com/saquib27/leetcode/tree/master/0198-house-robber) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saquib27/leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0983-minimum-cost-for-tickets](https://github.com/saquib27/leetcode/tree/master/0983-minimum-cost-for-tickets) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
