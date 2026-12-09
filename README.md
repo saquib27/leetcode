@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/saquib27/leetcode/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/saquib27/leetcode/tree/master/0155-min-stack) |
+| [0735-asteroid-collision](https://github.com/saquib27/leetcode/tree/master/0735-asteroid-collision) |
 ## Design
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/saquib27/leetcode/tree/master/0079-word-search) |
 | [0198-house-robber](https://github.com/saquib27/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/saquib27/leetcode/tree/master/0200-number-of-islands) |
+| [0735-asteroid-collision](https://github.com/saquib27/leetcode/tree/master/0735-asteroid-collision) |
 | [0994-rotting-oranges](https://github.com/saquib27/leetcode/tree/master/0994-rotting-oranges) |
 ## Depth-First Search
 |  |
@@ -93,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saquib27/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/saquib27/leetcode/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
